@@ -1,0 +1,8 @@
+Java systems programming starts with raw bytes and buffers.
+FileInputStream reads raw bytes into a byte[] buffer.
+BufferedReader wraps a Reader to read text line by line.
+java is case-sensitive when matching grep without -i.
+Java runs on the JVM across Linux, macOS, and Windows.
+Remember to handle FileNotFoundException and IOException cleanly.
+Always close streams with try-with-resources.
+Final line for tail -n verification!
