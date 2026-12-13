@@ -21,7 +21,7 @@ public class ValidAnagram {
 //        HashMap<Character,Integer> index2= new HashMap<>();
 //
 //        for(int i=0;i<s.length();i++){
-//            index1.put(s.charAt(i),index1.getOrDefault(s.charAt(i),0)+1);
+//            index1.put(s.charA3t(i),index1.getOrDefault(s.charAt(i),0)+1);
 //            index2.put(t.charAt(i),index2.getOrDefault(t.charAt(i),0)+1);
 //        }
 //
