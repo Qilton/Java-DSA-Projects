@@ -1,5 +1,5 @@
 Alpha beta gamma
 Java threads share heap memory
-  Delta epsilon zeta
+Delta epsilon zeta
 JAVA process builder spawns OS commands
 Theta iota kappa
