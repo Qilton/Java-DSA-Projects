@@ -8,16 +8,15 @@ import java.io.IOException;
  * - Handle missing file exceptions cleanly (non-zero exit code + stderr message).
  */
 public class MiniCat {
-    public static void main(String[] args) {
-        // TODO: Implement Day 1 Mini cat
+    public static void main( String[] args) {
         if (args.length == 0) {
             System.err.println("No file mentioned to print");
             System.exit(1);
         }
         int lines = 0;
-        for (int i = 0; i < args.length; i++) {
-            try (FileInputStream fi = new FileInputStream(args[i])) {
-                byte[] buff = new byte[5];
+        for (String file:args) {
+            try (FileInputStream fi = new FileInputStream(file)) {
+                byte[] buff = new byte[1024];
                 int bytesRead;
 
                 boolean atLineStart = true;

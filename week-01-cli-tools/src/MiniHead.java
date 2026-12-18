@@ -15,31 +15,32 @@ public class MiniHead {
                 System.out.println(line);
             }
         }catch (FileNotFoundException e){
-            System.err.println("File not found");
+            System.err.println("File not found"+e.getMessage());
             System.exit(1);
         }catch (IOException e){
-            System.err.println("I/O error");
+            System.err.println("I/O error"+e.getMessage());
             System.exit(1);
         }
     }
+
     public static void main(String[] args) {
-        // TODO: Implement Day 6 Mini head -n
+        String error="Invalid Arguments";
         String filepath=null;
         int noOfLines=10;
         for(int i=0;i<args.length;i++){
             if(args[i].equals("-n")){
                 if (i + 1 >= args.length) {
-                    System.err.println("Invalid arguments");
+                    System.err.println(error);
                     System.exit(1);
                 }
                 try {
                     noOfLines = Integer.parseInt(args[i + 1]);
                 } catch (NumberFormatException e) {
-                    System.err.println("Invalid arguments");
+                    System.err.println(error+e.getMessage());
                     System.exit(1);
                 }
                 if (noOfLines < 0) {
-                    System.err.println("Invalid arguments");
+                    System.err.println(error);
                     System.exit(1);
                 }
                 i++;
@@ -56,10 +57,10 @@ public class MiniHead {
             try(FileInputStream fi=new FileInputStream(filepath)){
                 head(fi,noOfLines);
             }catch (FileNotFoundException e){
-                System.err.println("File not found");
+                System.err.println("File not found"+e.getMessage());
                 System.exit(1);
             }catch (IOException e){
-                System.err.println("I/O error");
+                System.err.println("I/O error"+e.getMessage());
                 System.exit(1);
             }
 

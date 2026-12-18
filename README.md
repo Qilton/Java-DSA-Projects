@@ -60,8 +60,8 @@ java-roadmap/
 - [x] **Day 3** — Track A: *Top K Frequent Elements* | Track B: `MiniWc` Part 2 (`InputStream` refactor, `System.in`, `-l`, `-w`, `-c`)
 - [x] **Day 4** — Track A: *Product of Array Except Self* | Track B: `MiniGrep` Part 1 (`BufferedReader`, line numbers)
 - [x] **Day 5** — Track A: *Valid Sudoku* | Track B: `MiniGrep` Part 2 (`-i`, `-v`, multiple files; *optional: `-c` count & `Files.walk`*)
-- [ ] **Day 6** — Track A: *Encode and Decode Strings* (free on NeetCode.io / LintCode 659), *Longest Consecutive Sequence* | Track B: `MiniHead` / `MiniTail` (`-n` with fixed-size `ArrayDeque` ring buffer so large files never load into RAM)
-- [ ] **Day 7** — Track A: Re-solve 2 struggled Arrays & Hashing problems from scratch | Track B: Clean up Week 1 CLI tools (prefix multi-file `MiniGrep`, empty-file edge cases), run **SonarQube for IDE**, write README, push `week-01-cli-tools`
+- [x] **Day 6** — Track A: *Encode and Decode Strings* (free on NeetCode.io / LintCode 659), *Longest Consecutive Sequence* | Track B: `MiniHead` / `MiniTail` (`-n` with fixed-size `ArrayDeque` ring buffer so large files never load into RAM)
+- [x] **Day 7** — Track A: Re-solve 2 struggled Arrays & Hashing problems from scratch | Track B: Clean up Week 1 CLI tools (prefix multi-file `MiniGrep`, empty-file edge cases), run **SonarQube for IDE**, write README, push `week-01-cli-tools`
 
 ### Week 2: OS Processes, Streams & Piping (`week-02-process-shell/`)
 - [ ] **Day 8** — Track A: *Valid Palindrome*, *Two Sum II* | Track B: `ProcessRunner` (`ProcessBuilder`, stdout, exit code)

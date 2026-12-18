@@ -45,23 +45,22 @@ public class MiniWc {
     }
 
     public static void main(String[] args) {
-        // TODO: Implement Day 2-3 Mini wc
         boolean showBytes = false;
         boolean showLines = false;
         boolean showWords = false;
         String filePath = null;
-        for (int i = 0; i < args.length; i++) {
-            if (args[i].equals("-l")) {
+        for (String arg:args) {
+            if (arg.equals("-l")) {
                 showLines = true;
-            } else if (args[i].equals("-w")) {
+            } else if (arg.equals("-w")) {
                 showWords = true;
-            } else if (args[i].equals("-c")) {
+            } else if (arg.equals("-c")) {
                 showBytes = true;
-            } else if (args[i].startsWith("-")) {
+            } else if (arg.startsWith("-")) {
                 System.err.println("No such flag");
                 System.exit(1);
             } else {
-                filePath = args[i];
+                filePath = arg;
             }
         }
         boolean showAll = !showLines && !showWords && !showBytes;

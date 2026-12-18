@@ -10,7 +10,6 @@ public class MiniGrep {
 
 
     public static void main(String[] args) {
-        // TODO: Implement Day 4-5 Mini grep
         if(args.length<2){
             System.err.println("Not enough arguments");
             System.exit(1);
@@ -21,19 +20,19 @@ public class MiniGrep {
         boolean caseInsensitive=false;
         boolean invert=false;
 
-        for(int i=0;i< args.length;i++){
-            if(args[i].equals("-i")){
+        for(String arg:args){
+            if(arg.equals("-i")){
                 caseInsensitive=true;
-            }else if(args[i].equals("-v")){
+            }else if(arg.equals("-v")){
                 invert=true;
             }
-            else if(args[i].startsWith("-")){
+            else if(arg.startsWith("-")){
                 System.err.println("Not a valid flag");
                 System.exit(1);
             }else if(search==null){
-                search=args[i];
+                search=arg;
             }else{
-                files.add(args[i]);
+                files.add(arg);
             }
         }
         if (search == null || files.isEmpty()){
@@ -42,13 +41,13 @@ public class MiniGrep {
         }
         boolean found=false;
 
-        if(caseInsensitive==true){
+        if(caseInsensitive){
            search= search.toLowerCase();
         }
 
-        for(int i=0;i<files.size();i++){
+        for(String file:files){
             int lineNo=0;
-            try(BufferedReader fi=new BufferedReader(new FileReader(files.get(i)))){
+            try(BufferedReader fi=new BufferedReader(new FileReader(file))){
                 String line;
 
                 while((line=fi.readLine())!=null){
@@ -68,10 +67,10 @@ public class MiniGrep {
 
 
             } catch (FileNotFoundException e) {
-                System.err.println("File not found");
+                System.err.println("File not found"+e.getMessage());
                 System.exit(1);
             }catch(IOException e){
-                System.err.println("I/O error");
+                System.err.println("I/O error"+e.getMessage());
                 System.exit(1);
             }
         }
