@@ -40,9 +40,7 @@ public class ProcessRunner {
                 System.exit(1);
             }
 
-            for (int i = 2; i < args.length; i++) {
-                pbargs.add(args[i]);
-            }
+            pbargs = new ArrayList<>(List.of(args).subList(2, args.length));
         } else {
             pbargs = Arrays.asList(args);
         }
